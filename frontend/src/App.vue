@@ -27,4 +27,13 @@ import HelloWorld from './components/HelloWorld.vue'
 .logo.vue:hover {
   filter: drop-shadow(0 0 2em #42b883aa);
 }
+.content-card {
+  width: 600rpx;
+  background-color: white;
+  border: 1rpx solid #e92323;
+  border-radius: 12rpx;
+  box-shadow: 0 4rpx 12rpx rgba(0,0,0,0.1);
+  padding: 30rpx;
+  text-align: center;
+}
 </style>
