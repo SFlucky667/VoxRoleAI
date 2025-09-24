@@ -6,13 +6,17 @@
         <img src="@/assets/logo.png" alt="Logo" />
       </div>
       <h1>VoxRoleAI</h1>
-      <p>你的助手</p>
-      <p class="desc">xxxxxxxxxxxxx<br />小xxxxxxxxx</p>
+      <br />
+      <br />
       <ul class="features">
-        <li>xxxxx</li>
-        <li>xxxxxxx</li>
-        <li>xxxxxxx</li>
+        <li>情景营造</li>
+        <li>时空无阻</li>
+        <li>情绪价值</li>
       </ul>
+      <p class="desc">与情景化AI智能体沉浸共鸣！<br />
+      与懂你的AI智能体温暖对话！<br />
+        与历史名人AI智能体深度对话 ！<br /></p>
+
     </div>
 
     <!-- 右侧表单区域 -->
@@ -53,9 +57,7 @@
         <p class="terms">
           注册即表示您同意我们的 <a href="#">服务条款</a> 和 <a href="#">隐私政策</a>
         </p>
-        <p class="note">
-          免费用户每日可使用10次 • 升级获取更多功能
-        </p>
+
       </div>
     </div>
   </div>
@@ -230,9 +232,9 @@ const handleRegister = async (data: SubmitData) => {
 }
 
 .tabs button.active {
-  background: #f093fb;
+  background: #fdc04e;
   color: white;
-  border-color: #f093fb;
+  border-color: #fdc04e;
 }
 
 .footer {
@@ -243,7 +245,7 @@ const handleRegister = async (data: SubmitData) => {
 }
 
 .terms a {
-  color: #f093fb;
+  color: #fdc04e;
   text-decoration: underline;
 }
 
