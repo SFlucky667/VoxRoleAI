@@ -68,7 +68,7 @@ import { authLoginApi, authRegisterApi, type IAuthLoginRequest, type IAuthRegist
 import { useUserStore } from '@/stores'
 import { useRouter } from 'vue-router'
 
-const currentTab = ref('register')
+const currentTab = ref('login')
 const userStore = useUserStore()
 const router = useRouter()
 
@@ -81,7 +81,7 @@ const handleLogin = async (data: SubmitData) => {
     const res = await authLoginApi(payload)
     if (res?.data?.token) {
       userStore.setAuth(res.data.token, username)
-      router.push('/dashboard')
+      router.push('/Home')
       return
     }
   } catch (_) {
@@ -90,7 +90,7 @@ const handleLogin = async (data: SubmitData) => {
   // 本地兜底：保证开发阶段可进入控制台
   const fake = 'mock-token'
   userStore.setAuth(fake, username)
-  router.push('/dashboard')
+  router.push('/Home')
 }
 
 const handleRegister = async (data: SubmitData) => {
@@ -103,7 +103,7 @@ const handleRegister = async (data: SubmitData) => {
       const loginRes = await authLoginApi({ username, password: payload.password })
       if (loginRes?.data?.token) {
         userStore.setAuth(loginRes.data.token, username)
-        router.push('/dashboard')
+        router.push('/Home')
         return
       }
     } catch (_) {
@@ -116,7 +116,7 @@ const handleRegister = async (data: SubmitData) => {
   // 本地兜底：无论后端是否就绪，保证能进入控制台演示
   const fake = 'mock-token'
   userStore.setAuth(fake, username)
-  router.push('/dashboard')
+  router.push('/Home')
 }
 </script>
 
