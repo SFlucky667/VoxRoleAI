@@ -11,7 +11,7 @@
     </div>
 <!-- 新任务按钮   -->
     <div class="new-task-section">
-          <button class="new-task-btn">
+          <button class="new-task-btn" @click="goToCustom">
             <span class="btn-icon">+</span>
             <span class="btn-text">你的智能体</span>
             <span class="btn-shortcut">自定义</span>
@@ -41,8 +41,21 @@
 </template>
 
 <script>
+import { useRouter } from 'vue-router'
+
 export default {
   name: "Sidebar",
+  setup() {
+    const router = useRouter()
+    
+    const goToCustom = () => {
+      router.push('/custom')
+    }
+    
+    return {
+      goToCustom
+    }
+  },
   data(){
     return {
       menuItems: [
@@ -74,6 +87,17 @@ export default {
   display: flex;
   flex-direction: column;
   border-right: 1px solid #374151; /* border-gray-700 */
+}
+
+/* 实际使用的侧边栏容器 */
+.sidebar {
+  width: 256px;
+  height: 100%;
+  background-color: #111827;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #374151; /* 竖向分隔线 */
 }
 
 /* Logo 区域 */

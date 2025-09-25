@@ -24,9 +24,39 @@ const router = createRouter({
             name: 'Home',
             component: () => import('@views/HomeView.vue'),
             meta: { requiresAuth: true }
+        },
+        {
+            path: '/custom',
+            name: 'custom',
+            component: () => import('@/views/CustomAI.vue'),
+            meta: { requiresAuth: true }
         }
     ]
 })
 
 
 export default router
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
