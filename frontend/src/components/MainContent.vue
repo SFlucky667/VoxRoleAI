@@ -4,7 +4,8 @@
           <h2>发现AI智能体</h2>
           <div class="actions">
             <button class="btn btn-secondary">我的智能体</button>
-            <button class="btn btn-primary"><span>+</span>创建智能体</button>
+            <button class="btn btn-primary" @click="goTocreate">
+              <span>+</span>创建智能体</button>
           </div>
         </div>
 
@@ -25,7 +26,7 @@
             <h3>{{item.title}}</h3>
             <p>{{item.description}}</p>
             <div class="meta">
-              <span><i class="icon-fire"></i>>{{item.chatCount}}万人聊过</span>
+              <span><i class="icon-fire"></i>{{item.chatCount}}万人聊过</span>
               <span>. @{{item.author}}</span>
             </div>
           </div>
@@ -36,6 +37,12 @@
 
 <script setup lang="ts">
 import { ref, computed } from 'vue'
+import {useRouter} from "vue-router";
+
+const router = useRouter()
+const goTocreate = () => {
+  router.push("/create")
+}
 
 const tabs = ['解惑', '学习', '陪伴']
 const activeTab = ref('解惑')

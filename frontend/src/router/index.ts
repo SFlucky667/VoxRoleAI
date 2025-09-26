@@ -30,6 +30,12 @@ const router = createRouter({
             name: 'custom',
             component: () => import('@/views/CustomAI.vue'),
             meta: { requiresAuth: true }
+        },
+        {
+            path: '/create',
+            name: 'create',
+            component: () => import('@/views/CreateView.vue'),
+
         }
     ]
 })
